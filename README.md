@@ -14,6 +14,12 @@ It is therefore **not** the raw G&H testbed (results are not comparable with sta
 
 The TDVRP variant is the **time-window-free twin** of the TDVRPTW variant. Its instances are identical, with the `time_windows` array dropped. Capacity, fleet, service times, horizon and all `td` content, including both sha256 values, are identical to the TDVRPTW sibling. The horizon is the TDVRPTW-repaired one, so the twins stay exactly comparable. The time-window repair section below describes where that horizon comes from.
 
+### Departures and returns at the horizon
+
+The horizon [0, H] bounds the departure time on every arc, including the trip back to the depot. A vehicle may leave the last customer exactly at H. It completes the trip using the last period's speed. A separate depot window, when present, bounds the return time.
+
+In TDVRP the depot has no time window, so the vehicle may arrive after H. In TDVRPTW the depot closes at H, so it must arrive by H. The Duration objective minimizes elapsed time. Starting earlier can bring a vehicle back by H while increasing its travel time. See the [timing rule in the specification](https://github.com/ANR-MAMUT/MAMUT-routing-standard-specification/blob/d63d37befbfc63094049f168f11eabe15cfb775f/tex/td-core.tex#L12-L24) and the [comparison of return times for both variants](https://github.com/ANR-MAMUT/MAMUT-routing-Lera2026/issues/1#issuecomment-8124631496).
+
 ## 2 tiers, the canonical S2 core and the S1/S3 intensity ladder
 
 Scenario = rush slowdown factor a from IGP 2003 Table 1 (rush speed = midday speed ÷ a per category):

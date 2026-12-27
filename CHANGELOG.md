@@ -2,6 +2,12 @@
 
 All notable changes to the Lera2026 family are recorded here. The entry "2026-11: family repository" records the creation of this repository. The sections after it hold the changelogs of the 2 former repositories. They keep every entry, fact, date, count and commit reference, with the wording edited for style and the headings moved 2 levels down.
 
+## 2026-12-27. 951 improved Duration records
+
+[Alexis Moret](https://github.com/LBJLincoln) improved all 480 TDVRP records and 471 of the 480 TDVRPTW records in [issue #1](https://github.com/ANR-MAMUT/MAMUT-routing-Lera2026/issues/1). AI agents ran ruin and recreate with annealing under his direction. The search started from Florian Rascoussier's published solutions, in some cases via a solution to the TDVRPTW twin. The median improvement was 2.89%. The largest was 21.14% on TDVRPTW Lera-RC2_10_1-S3.
+
+The [verification record](contributions/2026-12-27-issue-1.json) links the submission to the previous records and the exact evaluations. The [README](README.md#departures-and-returns-at-the-horizon) clarifies the existing return rule. The instances, edition r1 manifests and evaluation profile are unchanged.
+
 ## 2026-11-26. Improved Duration records
 
 - Florian Rascoussier improved the total route duration for 16 TDVRPTW instances with Kayros 2.0.0.dev0. [Kayros development revision `dba5688`](https://github.com/0nyr/kayros/commit/dba56886167c854d2ae36b627128d6d419f811f4)
