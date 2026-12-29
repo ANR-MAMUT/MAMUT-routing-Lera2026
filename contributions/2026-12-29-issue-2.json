@@ -1,0 +1,31 @@
+{
+  "issue": "https://github.com/ANR-MAMUT/MAMUT-routing-Lera2026/issues/2",
+  "contributor": "eulari",
+  "baseline_commit": "582017b83024f7801d0c0c3963c5224dd91f944a",
+  "checker": "mamut-routing-lib 0.13.0",
+  "backends": [
+    "native",
+    "python"
+  ],
+  "evaluation_profile": "td-binary64-exact-v1",
+  "archive": "https://github.com/user-attachments/files/36917111/Lera2026-eulari-1-solutions.zip",
+  "archive_sha256": "d0c9d643a4af6cbbc82766e3927682dfcfbab84223c8bbb686d9f3bf5e75fd96",
+  "solutions": [
+    {
+      "instance": "Lera-C2_2_1-S2",
+      "instance_path": "TDVRPTW/S2/n=200/Lera-C2_2_1-S2.vrp.json",
+      "bks_path": "TDVRPTW/S2/n=200/Lera-C2_2_1-S2.bks.Duration.json",
+      "manifest_sha256": "9ecb234c0aeb6ccddfc5d93d76b24ff2675c0cb36940094b22ea86617232d13a",
+      "submission_path": "TDVRPTW/S2/n=200/Lera-C2_2_1-S2.sol.json",
+      "submission_sha256": "42a682b1e4372a619173fe22ba1a9d6e96be6e4edd7d07b9b5587f94047c621e",
+      "previous_bks_sha256": "85d0408c0d8437c7e474c544d4ccafd1a2dca2eee72aa470d13969002550d927",
+      "accepted_bks_sha256": "0dac1c35b041413f95af042e75cdda4a6eafa0760d2be7bee1318e6e9b21c6cc",
+      "previous_authors": "Alexis Moret",
+      "previous_cost": 19861.68783994925,
+      "accepted_cost": 19855.94019694282,
+      "previous_routes": 12,
+      "accepted_routes": 10,
+      "unchanged_routes": 3
+    }
+  ]
+}
