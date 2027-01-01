@@ -2,6 +2,10 @@
 
 All notable changes to the Lera2026 family are recorded here. The entry "2026-11: family repository" records the creation of this repository. The sections after it hold the changelogs of the 2 former repositories. They keep every entry, fact, date, count and commit reference, with the wording edited for style and the headings moved 2 levels down.
 
+## 2027-01-01. Theo Coleman (BespokeWorks AI Ltd) (Issue #5)
+
+Theo Coleman (BespokeWorks AI Ltd) submitted 41 TDVRPTW solutions from Route5 that improved the December 29 baseline. After applying earlier submissions, 32 still improved the record. The verification file includes all 41 comparisons. [Issue #5](https://github.com/ANR-MAMUT/MAMUT-routing-Lera2026/issues/5) · [Verification record](contributions/2027-01-01-issue-5.json)
+
 ## 2027-01-01. shg195 (Issue #4)
 
 shg195 improved 418 TDVRP and 255 TDVRPTW Duration records, including 13 previously improved in PR #3. The search used the solutions of Alexis Moret and Florian Rascoussier as starting plans or sources of routes. [Issue #4](https://github.com/ANR-MAMUT/MAMUT-routing-Lera2026/issues/4) · [Verification record](contributions/2027-01-01-issue-4.json)
