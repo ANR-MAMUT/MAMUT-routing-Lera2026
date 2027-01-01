@@ -2,6 +2,10 @@
 
 All notable changes to the Lera2026 family are recorded here. The entry "2026-11: family repository" records the creation of this repository. The sections after it hold the changelogs of the 2 former repositories. They keep every entry, fact, date, count and commit reference, with the wording edited for style and the headings moved 2 levels down.
 
+## 2027-01-01. ZeeLin Gopt (PR #3)
+
+ZeeLin Gopt improved 33 TDVRPTW Duration records, 25 at 200 customers and 8 at 400 customers. [PR #3](https://github.com/ANR-MAMUT/MAMUT-routing-Lera2026/pull/3) · [Verification record](contributions/2027-01-01-pr-3.json)
+
 ## 2026-12-29. Improvements by eulari
 
 eulari improved the TDVRPTW Duration record for `Lera-C2_2_1-S2` from 19,861.687840 to 19,855.940197 and reduced the route count from 12 to 10. AI coding agents wrote and ran the solver. Both exact checker backends agreed on the costs and route timings. [Issue #2](https://github.com/ANR-MAMUT/MAMUT-routing-Lera2026/issues/2) · [Verification record](contributions/2026-12-29-issue-2.json)
